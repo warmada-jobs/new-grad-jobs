@@ -1,8 +1,8 @@
 # US New Grad and Entry-Level Jobs
 
-Open new grad, early career and entry-level roles at US employers: 37 new grad and entry-level roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-11-28.
+Open new grad, early career and entry-level roles at US employers: 38 new grad and entry-level roles at 21 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-11-29.
 
-**By category:** Software Engineering (6) · Data Science / AI / ML (2) · Quant / Finance (1) · Hardware Engineering (3) · Other (25)
+**By category:** Software Engineering (6) · Data Science / AI / ML (2) · Quant / Finance (1) · Hardware Engineering (3) · Other (26)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. The category comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -40,10 +40,11 @@ A bad listing? Email hello@warmada.com with the link.
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Automation &amp; Controls Engineer, New Grads | Los Angeles, CA | Nov 17 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5476939008) · [Find the hiring manager](https://warmada.com/job/general-matter-automation-and-controls-engineer-new-grads-ab8c5ede-24c3-49b2-b893-9e7cb25d3216?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Process Engineer (New Grad) | Los Angeles, CA | Nov 17 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) · [Find the hiring manager](https://warmada.com/job/general-matter-process-engineer-new-grad-4ddab34b-577d-4ac7-8827-1995a5f10dca?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Other (25)
+## Other (26)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Physician Assistant (PA) - Urgent Care | Pembroke, Massachusetts, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5495010008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-physician-assistant-pa-urgent-care-51b724a0-350a-49a9-8f8f-cdc44b66aad1?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | Sturbridge, Massachusetts, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5494997008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-family-nurse-practitioner-fnp-urgent-care-1373bac6-afd9-4ab1-b25b-930621c99e61?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Physician Assistant/Associate (PA) - Urgent Care | Ellsworth, Maine, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5494968008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-physician-assistant-associate-pa-urgent-care-69eba836-d838-420c-a8ff-3fda62c0e657?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
