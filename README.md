@@ -1,8 +1,8 @@
 # US New Grad and Entry-Level Jobs
 
-Open new grad, early career and entry-level roles at US employers: 37 new grad and entry-level roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-11-30.
+Open new grad, early career and entry-level roles at US employers: 34 new grad and entry-level roles at 19 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-02.
 
-**By category:** Software Engineering (6) · Data Science / AI / ML (2) · Quant / Finance (1) · Hardware Engineering (3) · Other (25)
+**By category:** Software Engineering (6) · Data Science / AI / ML (1) · Quant / Finance (1) · Hardware Engineering (1) · Other (25)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. The category comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
@@ -19,12 +19,11 @@ A bad listing? Email hello@warmada.com with the link.
 | Secureframe | Software Engineer, New Grad | New York, NY | Nov 21 | [Apply](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) · [Find the hiring manager](https://warmada.com/job/secureframe-software-engineer-new-grad-41c17dee-5f5b-4c71-9446-4e95a5e4f1bd?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Formlabs](https://warmada.com/companies/formlabs?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Embedded Software Engineer - Entry Level | Boston, MA | Nov 19 | [Apply](https://careers.formlabs.com/job/8402093/apply/?gh_jid=8402093) · [Find the hiring manager](https://warmada.com/job/formlabs-embedded-software-engineer-entry-level-63c16b69-aae1-4b73-9cf5-224565c3989c?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Data Science / AI / ML (2)
+## Data Science / AI / ML (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | Integra FEC | Junior Data Scientist | Austin, Texas | Nov 18 | [Apply](https://job-boards.greenhouse.io/integra/jobs/5487065008) · [Find the hiring manager](https://warmada.com/job/integra-fec-junior-data-scientist-1504fe70-669f-4cb8-bb79-6f6b3e9e76ca?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [Roblox](https://warmada.com/companies/roblox?utm_source=github&utm_medium=list&utm_campaign=new-grad) | \[2027\] Data Scientist - PhD Early Career - Safety | San Mateo, CA, United States | Nov 16 | [Apply](https://careers.roblox.com/jobs/8384186?gh_jid=8384186) · [Find the hiring manager](https://warmada.com/job/roblox-2027-data-scientist-phd-early-career-safety-872fd550-ceaf-45a4-a049-bfde5056e194?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 ## Quant / Finance (1)
 
@@ -32,18 +31,18 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | Affirm | Internal Auditor I (2027 Early Career Program) | New York, New York, United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8206173003) · [Find the hiring manager](https://warmada.com/job/affirm-internal-auditor-i-2027-early-career-program-f8ad3ed7-8484-4866-bead-f43ad746bbbc?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Hardware Engineering (3)
+## Hardware Engineering (1)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Design Reliability Engineer (New Grad) | Los Angeles, CA | Nov 23 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) · [Find the hiring manager](https://warmada.com/job/general-matter-design-reliability-engineer-new-grad-2ec95be6-ae1d-4e12-88c3-ab036d4dce59?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Automation &amp; Controls Engineer, New Grads | Los Angeles, CA | Nov 17 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5476939008) · [Find the hiring manager](https://warmada.com/job/general-matter-automation-and-controls-engineer-new-grads-ab8c5ede-24c3-49b2-b893-9e7cb25d3216?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Process Engineer (New Grad) | Los Angeles, CA | Nov 17 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5485524008) · [Find the hiring manager](https://warmada.com/job/general-matter-process-engineer-new-grad-4ddab34b-577d-4ac7-8827-1995a5f10dca?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 ## Other (25)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Physician Assistant (PA) - Urgent Care | Manchester, New Hampshire, United States | Nov 30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496516008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-physician-assistant-pa-urgent-care-ab010f91-1879-488a-9b44-e02e4b1cded0?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | Manchester, New Hampshire, United States | Nov 30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496515008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-family-nurse-practitioner-fnp-urgent-care-39374a68-964f-4865-ae66-dedf1a808988?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [CannonDesign](https://warmada.com/companies/cannondesign?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Interior Designer - Entry Level | Dallas, TX | Nov 28 | [Apply](http://www.cannondesign.com/careers/?gh_jid=8962298002) · [Find the hiring manager](https://warmada.com/job/cannondesign-interior-designer-entry-level-bd21672c-7fd1-4b0d-8b57-0178d8bfcc3f?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Physician Assistant (PA) - Urgent Care | Pembroke, Massachusetts, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5495010008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-physician-assistant-pa-urgent-care-51b724a0-350a-49a9-8f8f-cdc44b66aad1?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | Sturbridge, Massachusetts, United States | Nov 25 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5494997008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-family-nurse-practitioner-fnp-urgent-care-1373bac6-afd9-4ab1-b25b-930621c99e61?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -67,5 +66,3 @@ A bad listing? Email hello@warmada.com with the link.
 | Affirm | Capital Markets Specialist I (2027 Early Career Program) | New York, New York, United States | Nov 19 | [Apply](https://job-boards.greenhouse.io/affirm/jobs/8205833003) · [Find the hiring manager](https://warmada.com/job/affirm-capital-markets-specialist-i-2027-early-career-program-79739aa8-d31d-4778-9293-6ba666616a99?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Blink Health](https://warmada.com/companies/blink-health?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Staff Pharmacist, Entry Level Closed-Door \| Onsite, Chesterfield | Chesterfield, MO | Nov 19 | [Apply](https://job-boards.greenhouse.io/blinkhealth/jobs/8951416002) · [Find the hiring manager](https://warmada.com/job/blink-health-staff-pharmacist-entry-level-closed-door-onsite-chesterfield-8b84e5f2-a246-442e-9e9b-d1cdf33fd8c1?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Tellos, Inc.](https://warmada.com/companies/tellos-inc?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Entry-Level Autism Therapist | United States \| Gorham, NH | Nov 18 | [Apply](https://jobs.ashbyhq.com/tellos/a9cff95f-669d-4e36-a591-b24c09c4ef7e) · [Find the hiring manager](https://warmada.com/job/tellos-inc-entry-level-autism-therapist-e32987b5-9d2b-482d-929b-50f9c158a3dd?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [Eight Sleep](https://warmada.com/companies/eight-sleep?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Business Functions (full-time) | New York City | Nov 17 | [Apply](https://jobs.ashbyhq.com/eightsleep/80518ba7-3b58-4131-b5c2-78c1b660b9ef) · [Find the hiring manager](https://warmada.com/job/eight-sleep-new-grad-business-functions-full-time-e6b0064f-d30c-4269-940e-d99ee5c85656?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8794 | Alabama, Iowa, Oklahoma, Texas | Nov 17 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5475470008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8794-d8be0097-967d-41ba-9da8-cce4fe52bb13?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
