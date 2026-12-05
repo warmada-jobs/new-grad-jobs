@@ -1,14 +1,14 @@
 # US New Grad and Entry-Level Jobs
 
-Open new grad, early career and entry-level roles at US employers: 36 new grad and entry-level roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-04.
+Open new grad, early career and entry-level roles at US employers: 34 new grad and entry-level roles at 18 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-05.
 
-**By category:** Software Engineering (5) · Data Science / AI / ML (1) · Hardware Engineering (1) · Other (29)
+**By category:** Software Engineering (4) · Data Science / AI / ML (1) · Hardware Engineering (1) · Other (28)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever and Workday every day and keeps the postings that name a US location. The category comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (5)
+## Software Engineering (4)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -16,7 +16,6 @@ A bad listing? Email hello@warmada.com with the link.
 | [Burgess &amp; Niple](https://warmada.com/companies/burgess-and-niple?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Water/Wastewater Engineer, Early Career | Columbus, OH | Nov 25 | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4514397009) · [Find the hiring manager](https://warmada.com/job/burgess-and-niple-water-wastewater-engineer-early-career-6865831b-632f-46f6-a65c-8dfebe420dbc?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Skydio](https://warmada.com/companies/skydio?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Product Design Engineer (Early Career) | San Mateo, California, United States | Nov 24 | [Apply](https://jobs.ashbyhq.com/skydio/ba62805c-ebe7-4b99-85af-f58c807b4dd1) · [Find the hiring manager](https://warmada.com/job/skydio-product-design-engineer-early-career-30ffbca1-2ea0-402d-a0b6-4c49d07d72ea?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Burgess &amp; Niple](https://warmada.com/companies/burgess-and-niple?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Water/Wastewater Engineer, Early Career | Columbus, OH | Nov 23 | [Apply](https://job-boards.greenhouse.io/burgessniple/jobs/4506409009) · [Find the hiring manager](https://warmada.com/job/burgess-and-niple-water-wastewater-engineer-early-career-2889c7c6-79cd-41fc-9903-60666d1efdc3?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| Secureframe | Software Engineer, New Grad | New York, NY | Nov 21 | [Apply](https://jobs.ashbyhq.com/secureframe/ab69f040-9b87-4420-9150-edc6e4f54cfb) · [Find the hiring manager](https://warmada.com/job/secureframe-software-engineer-new-grad-41c17dee-5f5b-4c71-9446-4e95a5e4f1bd?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 ## Data Science / AI / ML (1)
 
@@ -30,10 +29,11 @@ A bad listing? Email hello@warmada.com with the link.
 | --- | --- | --- | --- | --- |
 | [General Matter](https://warmada.com/companies/general-matter?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Design Reliability Engineer (New Grad) | Los Angeles, CA | Nov 23 | [Apply](https://job-boards.greenhouse.io/generalmatter/jobs/5492316008) · [Find the hiring manager](https://warmada.com/job/general-matter-design-reliability-engineer-new-grad-2ec95be6-ae1d-4e12-88c3-ab036d4dce59?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Other (29)
+## Other (28)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
+| [Litify](https://warmada.com/companies/litify?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior Designer | New York, NY | Dec 4 | [Apply](https://job-boards.greenhouse.io/litify/jobs/8447349) · [Find the hiring manager](https://warmada.com/job/litify-junior-designer-bdf23d3b-d389-4086-bd10-b5bcdebf30b3?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | Cardless | Customer Support Team Member (New Grad) | Remote (USA) | Dec 3 | [Apply](https://jobs.ashbyhq.com/cardless/306e823d-4645-49b9-87c8-fedb1938857f) · [Find the hiring manager](https://warmada.com/job/cardless-customer-support-team-member-new-grad-26ce6b06-089b-4b60-aa1d-6d31a92bdd5a?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | Airtable | Junior Sales and Account Manager | Austin, TX | Dec 3 | [Apply](https://job-boards.greenhouse.io/airtable/jobs/8970447002) · [Find the hiring manager](https://warmada.com/job/airtable-junior-sales-and-account-manager-dbe616c5-ca74-4269-9f0f-1c797d8043d9?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Revivn](https://warmada.com/companies/revivn?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior IT Helpdesk Technician | Brooklyn, NY | Dec 3 | [Apply](https://job-boards.greenhouse.io/revivn/jobs/5316019007) · [Find the hiring manager](https://warmada.com/job/revivn-junior-it-helpdesk-technician-9286d057-3187-4fc6-a309-906e321aed76?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
@@ -61,5 +61,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information specialist I-Entry Level-8954 | North Carolina, Wisconsin | Nov 23 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5490635008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8954-96560482-b15a-44fd-8051-43f7a002ec66?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8880 | Iowa, Oklahoma, Mississippi, Texas | Nov 23 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5482030008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8880-8939412c-8b87-4461-a30a-be8ac9b02352?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8767 | Alabama, Louisiana, North Dakota, North Carolina | Nov 23 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5473566008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8767-77b89472-31c1-434d-80c8-8b6c84d02922?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8788 | Alabama, Mississippi, South Carolina, Texas | Nov 20 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5475054008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8788-1871d607-3df5-4791-a292-273953a2fd35?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [ENSCO, Inc.](https://warmada.com/companies/ensco-inc?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior Technician | Chambersburg, Pennsylvania, United States | Nov 20 | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5485760008) · [Find the hiring manager](https://warmada.com/job/ensco-inc-junior-technician-5b5aebcb-718f-4598-b8bc-896649618e4d?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
