@@ -1,6 +1,6 @@
 # US New Grad and Entry-Level Jobs
 
-Open new grad, early career and entry-level roles at US employers: 36 new grad and entry-level roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-13.
+Open new grad, early career and entry-level roles at US employers: 36 new grad and entry-level roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-14.
 
 **By category:** Software Engineering (6) · Data Science / AI / ML (2) · Hardware Engineering (3) · Other (25)
 
