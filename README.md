@@ -1,29 +1,31 @@
 # US New Grad and Entry-Level Jobs
 
-Open new grad, early career and entry-level roles at US employers: 36 new grad and entry-level roles at 20 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-14.
+Open new grad, early career and entry-level roles at US employers: 36 new grad and entry-level roles at 21 companies, each posted in the last 14 days and still open. **Updated every day by [Warmada](https://warmada.com/?utm_source=github&utm_medium=list&utm_campaign=new-grad).** Last updated 2026-12-15.
 
-**By category:** Software Engineering (6) · Data Science / AI / ML (2) · Hardware Engineering (3) · Other (25)
+**By category:** Software Engineering (7) · Data Science / AI / ML (3) · Hardware Engineering (3) · Other (23)
 
 **How it is built.** Warmada reads public company job boards such as Greenhouse, Ashby, Lever, Workday and Eightfold every day and keeps the postings that name a US location. The category comes from keywords in the title, so a role can land in the wrong one. Nobody sorts this list by hand. Apply on the employer's own site; "Find the hiring manager" opens the posting on Warmada, which suggests who is likely hiring for it.
 
 A bad listing? Email hello@warmada.com with the link.
 
-## Software Engineering (6)
+## Software Engineering (7)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Netic](https://warmada.com/companies/netic?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Forward Deployed Engineer (New Grad) | San Francisco | Dec 11 | [Apply](https://jobs.ashbyhq.com/netic/6cf904cf-6859-447d-a6c8-69cdc22ed717) · [Find the hiring manager](https://warmada.com/job/netic-forward-deployed-engineer-new-grad-3c331430-7413-4f8b-9c3f-30b820d4f4f8?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Netic](https://warmada.com/companies/netic?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Software Engineer, Product (New Grad) | San Francisco | Dec 11 | [Apply](https://jobs.ashbyhq.com/netic/6186933a-249f-4700-a690-ebc621a24baf) · [Find the hiring manager](https://warmada.com/job/netic-software-engineer-product-new-grad-70d17a14-eb2a-4289-9f52-a6378ae6b13a?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| [Cowboy Space Corp.](https://warmada.com/companies/cowboy-space-corp?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Fluids Engineer - Early Career | Kent, Washington | Dec 9 | [Apply](https://jobs.ashbyhq.com/cowboyspace/28b2ac23-a7b8-4962-8667-e28060a59b20) · [Find the hiring manager](https://warmada.com/job/cowboy-space-corp-fluids-engineer-early-career-5a811772-1159-41a8-844d-b4b77f5d2955?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [OTR Solutions](https://warmada.com/companies/otr-solutions?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior Salesforce Platform Engineer | Roswell, GA | Dec 9 | [Apply](https://job-boards.greenhouse.io/otrcapital1/jobs/8978284002) · [Find the hiring manager](https://warmada.com/job/otr-solutions-junior-salesforce-platform-engineer-2e3e26d4-3072-4cfc-94df-9d9828378714?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Astro Mechanica](https://warmada.com/companies/astro-mechanica?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Airframe Build Engineer (Early Career) | San Francisco | Dec 4 | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/ae3bd675-ad9d-4980-a1f5-56c3f1a6448a) · [Find the hiring manager](https://warmada.com/job/astro-mechanica-airframe-build-engineer-early-career-a8983ebc-20ad-4d50-9968-04f43e0eff50?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Eyebot](https://warmada.com/companies/eyebot?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior Vision Engineer | Boston | Dec 4 | [Apply](https://jobs.ashbyhq.com/eyebot/77547a64-219f-4ed1-8aad-461021514cdc) · [Find the hiring manager](https://warmada.com/job/eyebot-junior-vision-engineer-74c44e86-28f5-4d61-b0a7-d715a9ea705f?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Astro Mechanica](https://warmada.com/companies/astro-mechanica?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Aerodynamics Engineer (Early Career) | San Francisco | Dec 2 | [Apply](https://jobs.ashbyhq.com/Astro-Mechanica/3211c29b-caac-427a-9f8d-1e5e60f7684d) · [Find the hiring manager](https://warmada.com/job/astro-mechanica-aerodynamics-engineer-early-career-86276444-a333-4cc4-b395-3bd2824191c7?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Data Science / AI / ML (2)
+## Data Science / AI / ML (3)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
 | [Roblox](https://warmada.com/companies/roblox?utm_source=github&utm_medium=list&utm_campaign=new-grad) | \[2027\] Data Scientist - PhD Early Career - Economy | San Mateo, CA, United States | Dec 11 | [Apply](https://careers.roblox.com/jobs/8379556?gh_jid=8379556) · [Find the hiring manager](https://warmada.com/job/roblox-2027-data-scientist-phd-early-career-economy-8838c25c-a0b0-486c-aa2f-aa78dabcb456?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
+| [Adobe](https://warmada.com/companies/adobe?utm_source=github&utm_medium=list&utm_campaign=new-grad) | 2027 University Graduate - Research Scientist/Engineer | Seattle | Dec 9 | [Apply](https://adobe.wd5.myworkdayjobs.com/external_experienced/job/Seattle/XMLNAME-2027-University-Graduate---Research-Scientist-Engineerr_R173582) · [Find the hiring manager](https://warmada.com/job/adobe-2027-university-graduate-research-scientist-engineer-68591db6-a6df-49c2-9fcb-32c0dfe3798b?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [ENSCO, Inc.](https://warmada.com/companies/ensco-inc?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior Scientific Data Analyst | Melbourne, Florida, United States | Dec 1 | [Apply](https://job-boards.greenhouse.io/ensco/jobs/5497705008) · [Find the hiring manager](https://warmada.com/job/ensco-inc-junior-scientific-data-analyst-695012c8-b9c0-4617-927c-17d1a09f61a0?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
 ## Hardware Engineering (3)
@@ -34,7 +36,7 @@ A bad listing? Email hello@warmada.com with the link.
 | [Formlabs](https://warmada.com/companies/formlabs?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Mechanical Engineer - Entry Level | Somerville, MA | Dec 9 | [Apply](https://careers.formlabs.com/job/8456705/apply/?gh_jid=8456705) · [Find the hiring manager](https://warmada.com/job/formlabs-mechanical-engineer-entry-level-5a8af068-f018-4da7-b494-ee8cd762b199?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Formlabs](https://warmada.com/companies/formlabs?utm_source=github&utm_medium=list&utm_campaign=new-grad) | R+D Reliability/Test Engineer - Entry level | Somerville, MA | Dec 7 | [Apply](https://careers.formlabs.com/job/8458136/apply/?gh_jid=8458136) · [Find the hiring manager](https://warmada.com/job/formlabs-r-d-reliability-test-engineer-entry-level-36c0a5d1-7212-45bb-90d7-972732b61ecf?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 
-## Other (25)
+## Other (23)
 
 | Company | Role | Location | Posted | Links |
 | --- | --- | --- | --- | --- |
@@ -61,5 +63,3 @@ A bad listing? Email hello@warmada.com with the link.
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8846 | South Carolina | Dec 2 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5479629008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8846-d1014bc4-0efc-4bfd-bd96-a8fc0b53ea80?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Datavant](https://warmada.com/companies/datavant?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Health Information Specialist I-Entry Level-8845 | North Carolina, South Carolina | Dec 2 | [Apply](https://www.datavant.com/about/careers/open-roles/job?gh_jid=5479586008) · [Find the hiring manager](https://warmada.com/job/datavant-health-information-specialist-i-entry-level-8845-19e90723-8ae2-4ec9-869f-95e2755961bc?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
 | [Comstock](https://warmada.com/companies/comstock?utm_source=github&utm_medium=list&utm_campaign=new-grad) | Junior AV Technician | Reston, VA | Dec 1 | [Apply](https://job-boards.greenhouse.io/comstock/jobs/4529799009) · [Find the hiring manager](https://warmada.com/job/comstock-junior-av-technician-a18b10f7-36df-4784-975e-61b69577d897?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Physician Assistant (PA) - Urgent Care | Manchester, New Hampshire, United States | Nov 30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496516008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-physician-assistant-pa-urgent-care-ab010f91-1879-488a-9b44-e02e4b1cded0?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
-| [ConvenientMD](https://warmada.com/companies/convenientmd?utm_source=github&utm_medium=list&utm_campaign=new-grad) | New Grad - Family Nurse Practitioner (FNP) - Urgent Care | Manchester, New Hampshire, United States | Nov 30 | [Apply](https://job-boards.greenhouse.io/convenientmd/jobs/5496515008) · [Find the hiring manager](https://warmada.com/job/convenientmd-new-grad-family-nurse-practitioner-fnp-urgent-care-39374a68-964f-4865-ae66-dedf1a808988?utm_source=github&utm_medium=list&utm_campaign=new-grad) |
